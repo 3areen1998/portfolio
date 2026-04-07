@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="signin.css">
+    <title>Sign Up</title>
+</head>
+<body>
+    <div class="FormSignUp">
+        <h1>Sign Up</h1>
+        <h2>Welcome! Please enter your credentials to sign up.</h2>
+        <input type="text" placeholder="Username" id="username">
+        <br>
+        <input type="email" placeholder="Email" id="email">
+        <br>
+        <input type="password" placeholder="Password" id="password">
+        <br>
+        <input type="password" placeholder="Confirm Password" id="confirmPassword">
+        <p id="errorMessage"></p>
+
+        <input type="button" value="Sign Up" onclick="signUp()" id="SignUpButton">
+        <p>Already have an account? <a href="signin.html">Sign In</a></p>
+        <p>Guest user? <a href="index.html">Home</a></p>
+    </div>
+
+    <script>
+     
+
+        function signUp() {
+    const username = document.getElementById("username").value;
+    const password = document.getElementById("password").value;
+    const email = document.getElementById("email").value;
+    const confirmPassword = document.getElementById("confirmPassword").value;
+    const errorMessage = document.getElementById("errorMessage");
+
+
+  
+    
+      // Clear previous errors
+      errorMessage.textContent = "";
+
+      // Basic validation
+      if (!username || !email || !password || !confirmPassword) {
+        errorMessage.textContent = "Please fill in all fields.";
+        return;
+      }
+
+      if (password !== confirmPassword) {
+        errorMessage.textContent = "Passwords do not match.";
+        return;
+      }
+
+      if (password.length < 6) {
+        errorMessage.textContent = "Password must be at least 6 characters.";
+        return;
+      }
+
+
+    localStorage.setItem("username", username);
+    localStorage.setItem("password", password);
+    
+    alert("Sign-up successful!");
+    window.location.href = "index.html"; // Redirect to the home page after sign-up
+}
+
+    </script>
+</body>
+</html>
+

@@ -1,0 +1,28 @@
+#service{
+    font-family: 'papyrus';
+    width: 240px;
+    height: 210px;
+    background-color:  #8E6439;
+
+    flex-wrap: wrap;
+
+}
+.services-container {
+    flex-direction: row;
+  }
+
+
+  #service h4 {
+    font-family: 'papyrus';
+    color: white;
+    text-align: center;
+    width: 100%;
+    margin: 0;
+    padding: 10px;
+    font-size: 18px;
+  }
+
+  #service img {
+    height: auto;
+    display: block;
+  }

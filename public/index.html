@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Areen media designer</title>
+</head>
+<body>
+    <div class="header">
+        <input id="username" type="text" placeholder="enter your username">
+        <input id="password" type="password" placeholder="enter your password">
+        <input type="button" value="sign up" onclick="signUp()">
+    </div>
+
+
+    <div class="mainSection">
+    <h1>Areen Media</h1>
+    <div class="secoundSection">
+        <p>  
+             About Me:<br>
+             I'm Areen — a Creative Media Graphic Designer & Strategic Social Media Marketer 
+             I specialize in crafting visually compelling designs and building strong brand presence across digital platforms.
+             From eye-catching logos to scroll-stopping social media content, I blend creativity with strategy to help businesses stand out and connect with their audience.
+        </p>
+        <img src="img/me.jpg" alt="Me" class="secoundSection">
+    </div>
+</div>
+
+
+    <div class="title">
+        <h1>Our Services</h1>
+        <h3>we offer a wide range of services in media design , including:</h3>
+    </div>
+
+        <div class="services-container">
+           <div class="service">
+              <h4>Graphic design</h4>
+              <img src="https://images.pexels.com/photos/326503/pexels-photo-326503.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="graphic design" class="graphicdesign">
+                <p>we create a professional logo and other graphic design stuff for your company</p>
+            </div>
+           <div class="service">
+              <h4>Social media manager</h4>
+              <img src="https://images.pexels.com/photos/1092671/pexels-photo-1092671.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="graphic design" class="graphicdesign">
+                <p>we manage your social media accounts</p>
+            </div>
+           <div class="service">
+        <h4>Video Maker</h4>
+        <img src="https://images.pexels.com/photos/257904/pexels-photo-257904.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="graphic design" class="graphicdesign">
+          <p>we create a professional Reels and videos for your social media accounts business</p>
+          </div>
+        <div class="service">
+        <h4>Website Development</h4>
+        <img src="https://images.pexels.com/photos/4816921/pexels-photo-4816921.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="graphic design" class="graphicdesign">
+        <p>we build a professional Website for your company</p>
+        </div>
+    </div>
+
+
+    <div class="footer">
+        <a href="https://www.instagram.com/areen.media/?igsh=Y2YyMWNmZmZrNWpt&utm_source=qr#">Instagram:areen.media</a>
+        <a href="https://www.instagram.com/areen.media/?igsh=Y2YyMWNmZmZrNWpt&utm_source=qr#">Facebook:areen.media</a>
+        <a href="https://www.instagram.com/areen.media/?igsh=Y2YyMWNmZmZrNWpt&utm_source=qr#">Tik Tok:areen.media</a>
+        <a href="https://www.instagram.com/areen.media/?igsh=Y2YyMWNmZmZrNWpt&utm_source=qr#">Youtoub:areen.media</a>
+    </div>
+
+
+    <script src="script.js"></script>
+    <script>
+        window.addEventListener('load', () => {
+            let theNav = document.querySelector(".header");
+            theNav.innerHTML = "";
+            theNav.appendChild(createNavBar(arrForNav, "About"));
+            
+        });
+
+
+
+        function signUp(){
+            const username = document.getElementById("username").value;
+            const password = document.getElementById("password").value;
+            alert("Signed up with username: " + username);
+
+        }
+
+    </script>
+</body>
+</html>

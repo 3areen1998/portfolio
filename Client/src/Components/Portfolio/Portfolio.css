@@ -1,0 +1,31 @@
+.portfolio {
+    width: 100%;
+    background-color: #f6f1eb;
+}
+
+.portfolio h1 {
+    font-size: 150%;
+    color: #8e653d;
+}
+
+.project-list {
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    justify-self: center;
+}
+
+.project-item {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    width: calc(33.333% - 20px);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.project-item h2 {
+    font-size: 100%;
+    color: #8e653d;
+}

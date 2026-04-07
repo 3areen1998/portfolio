@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="signin.css" />
+  <title>Sign In</title>
+</head>
+<body>
+
+  <div class="FormSignIn">
+    <h1>Sign In</h1>
+    <h2>Welcome! Please enter your credentials to sign in.</h2>
+    <input type="text" placeholder="Username" id="usernameInput" />
+    <input type="password" placeholder="Password" id="passwordInput" />
+    <input type="button" value="Sign In" onclick="SignIn('index.html')" id="SignInButton" />
+    <input type="button" value="Delete Account" onclick="deleteAccount()" id="DeleteButton" />
+    <br />
+    <p>Don't have an account? <a href="signup.html">Sign up</a></p>
+    <p>Are you a guest? <a href="index.html">Home</a></p>
+  </div>
+  <script>
+    function SignIn(url) {
+      const username = document.getElementById('usernameInput').value;
+      const password = document.getElementById('passwordInput').value;
+  
+      if (!username) {
+        alert("Please enter your username.");
+        return;
+      }
+  
+      if (!password) {
+        alert("Please enter your password.");
+        return;
+      }
+  
+      // Simulated user data (you should replace this with a real API call)
+      const correctPassword = "123456"; // example only
+  
+      if (password !== correctPassword) {
+        alert("Incorrect password.");
+        return;
+      }
+  
+      console.log("Username:", username);
+      console.log("Password:", password);
+  
+      window.location.href = url;
+    }
+  </script>
+  
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,272 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.mainSection{
+    width: 100%;
+}
+
+.mainSection h1{
+    font-family: 'papyrus';
+    font-size: 75px;
+    color:#8E6439;
+    text-align: center;
+}
+
+.SecoundSection  {
+    font-size: 22px;
+    font-family: 'papyrus';
+    text-align: center;
+    background-color: #8E6439;
+    color: antiquewhite;
+    display: flex;
+    align-items: center;
+    flex: 1;
+    padding: 10px;
+
+
+}
+
+
+.secoundSection p {
+    font-family: 'papyrus';
+    text-align: center;
+    color: antiquewhite;
+    font-size: 22px;
+    margin-bottom: 20px;
+    background-color: #8E6439;
+}
+
+
+.secoundSection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: #8E6439;
+}
+
+#PortfolioSection h1 {
+    font-family: 'papyrus';
+    font-size: 75px;
+    color:#8E6439;
+    text-align: center;
+}
+#PortfolioSection h2{
+    font-family: 'papyrus';
+    text-align: center;
+    color:antiquewhite;
+    margin-bottom: 20px;
+    background-color: #8E6439;
+}
+#ContactUsSection h1{
+    font-family: 'papyrus';
+    font-size: 75px;
+    color:#8E6439;
+    text-align: center;
+}
+#ContactUsSection h2{
+    font-family: 'papyrus';
+    text-align: center;
+    background-color: #8E6439;
+    font-size: 30px;
+    color: antiquewhite;
+}
+
+.OurServices h1{
+    font-family: 'papyrus';
+    text-align: center;
+    color: #8E6439;
+}
+.OurServices h3{
+    font-family: 'papyrus';
+    text-align: center;
+    color: #8E6439;
+}
+
+nav {
+    width: 100%;
+    height: 100px;
+    font-family: 'papyrus';
+    background-color: #ffff;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+.nav-item {
+    color: #8E6439;
+    text-decoration: none;
+    padding: 5px 9px;
+}
+
+.nav-item.active {
+    background-color:whitesmoke
+    
+}
+
+
+.personCard {
+    font-family: 'papyrus';
+    width: 240px;
+    height: 300px;
+    text-align: center;
+    background-color:  #8E6439;
+}
+
+.personCard img {
+    width: 200px;
+    height: 100px;
+    margin-top: 20px;
+}
+
+.personCard img:hover{
+    transform: scale(1.1) rotate(1deg);
+    filter: brightness(1.1) contrast(1.05);
+}
+.personCard h3 {
+color:rgb(248, 244, 225);
+padding: 10px;
+
+}
+
+.graphicdesign{
+    width: 100%;
+    height: 100%;
+}
+
+.portfolioGallery {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 5px;
+align-items: start;
+}
+
+#myLogo{
+    height: 50%;
+    margin-bottom: 50px;
+    margin-right: 60%;
+}
+
+.secoundSection img {
+    width: 50%;
+    height: 50%;
+    position: relative;
+}
+
+.footer{
+    width: 100%;
+    margin-top:20%;
+}
+
+.service {
+    font-family: 'papyrus';
+    width: 240px;
+    height: 210px;
+    background-color:  #8E6439;
+    flex-wrap: wrap;
+    
+    cursor: pointer;
+    
+
+}
+.services-container {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+    justify-content: center;
+    gap: 20px;
+    
+
+  }
+
+
+  .service h4 {
+    font-family: 'papyrus';
+    color: white;
+    text-align: center;
+    width: 100%;
+    margin: 0;
+    padding: 10px;
+    font-size: 18px;
+  }
+
+  .service img:hover{
+    transform: scale(1.1) rotate(1deg);
+    filter: brightness(1.1) contrast(1.05);
+  }
+
+  .service img {
+    height: auto;
+    display: block;
+  }
+
+.title{
+    background: #8E6439;
+}
+
+  .title h1,
+  .title h3{
+    font-family: 'papyrus';
+    text-align: center;
+    color: whitesmoke;
+    margin-top: 1px;
+    font-size: 25px;
+  }
+
+ .service p {
+    font-family: 'papyrus';
+    text-align: center;
+    color: antiquewhite;
+    font-size: 22px;
+    margin-bottom: 20px;
+    background-color: #8E6439;
+    padding: 10px;
+ } 
+
+
+ #SignInButton{
+    cursor: pointer;
+ }
+
+ .footer{
+    background-color: #8E6439;
+    color: antiquewhite;
+    text-align: center;
+    padding: 20px;
+    font-family: 'papyrus';
+    font-size: 22px;
+    gap: 20px;
+
+    display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+ }
+
+
+ .footer a {
+    color: antiquewhite;
+    text-decoration: none;
+    font-family: 'papyrus';
+    font-size: 22px;
+    margin-left: 10px;
+ }
+
+ .footer a:hover {
+    color: antiquewhite; /* modern turquoise */
+  transform: scale(1.05);
+ }
+ #searchInput {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    font-size: 16px;
+  }
+  #logo{
+    width: 80%;
+    height: 60%;
+  }

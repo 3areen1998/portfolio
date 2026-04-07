@@ -1,0 +1,14 @@
+.AboutUs {
+    background-color: #f6f1eb;
+}
+
+.AboutUs h1 {
+    color: #8e653d;
+    font-size: 150%;
+}
+
+.AboutUs p {
+    color: #8e653d;
+    font-size: medium;
+    padding: 10px;
+}
